@@ -1,0 +1,257 @@
+{
+  "names": [
+    "Event 6h",
+    "Event 12h",
+    "Event 24h",
+    "Event 48h",
+    "ICU 6h",
+    "ICU 12h",
+    "ICU 24h",
+    "ICU 48h",
+    "ICU >7 days"
+  ],
+  "scores": {
+    "XGBoost": [
+      {
+        "positives": 474,
+        "n": 2964,
+        "brier": 0.10662,
+        "auroc": 0.7803
+      },
+      {
+        "positives": 694,
+        "n": 2964,
+        "brier": 0.14977,
+        "auroc": 0.7337
+      },
+      {
+        "positives": 954,
+        "n": 2964,
+        "brier": 0.18216,
+        "auroc": 0.7308
+      },
+      {
+        "positives": 1195,
+        "n": 2964,
+        "brier": 0.21047,
+        "auroc": 0.6915
+      },
+      {
+        "positives": 2668,
+        "n": 2964,
+        "brier": 0.08603,
+        "auroc": 0.6579
+      },
+      {
+        "positives": 2373,
+        "n": 2964,
+        "brier": 0.15192,
+        "auroc": 0.6542
+      },
+      {
+        "positives": 1873,
+        "n": 2964,
+        "brier": 0.21829,
+        "auroc": 0.6461
+      },
+      {
+        "positives": 1206,
+        "n": 2964,
+        "brier": 0.22155,
+        "auroc": 0.677
+      },
+      {
+        "positives": 531,
+        "n": 2964,
+        "brier": 0.1452,
+        "auroc": 0.6161
+      }
+    ],
+    "GRU": [
+      {
+        "positives": 474,
+        "n": 2964,
+        "brier": 0.10797,
+        "auroc": 0.7752
+      },
+      {
+        "positives": 694,
+        "n": 2964,
+        "brier": 0.15014,
+        "auroc": 0.7357
+      },
+      {
+        "positives": 954,
+        "n": 2964,
+        "brier": 0.18329,
+        "auroc": 0.7262
+      },
+      {
+        "positives": 1195,
+        "n": 2964,
+        "brier": 0.20978,
+        "auroc": 0.6958
+      },
+      {
+        "positives": 2668,
+        "n": 2964,
+        "brier": 0.08647,
+        "auroc": 0.6713
+      },
+      {
+        "positives": 2373,
+        "n": 2964,
+        "brier": 0.1504,
+        "auroc": 0.6651
+      },
+      {
+        "positives": 1873,
+        "n": 2964,
+        "brier": 0.21768,
+        "auroc": 0.6481
+      },
+      {
+        "positives": 1206,
+        "n": 2964,
+        "brier": 0.22005,
+        "auroc": 0.6753
+      },
+      {
+        "positives": 531,
+        "n": 2964,
+        "brier": 0.14306,
+        "auroc": 0.6657
+      }
+    ],
+    "LSTM": [
+      {
+        "positives": 474,
+        "n": 2964,
+        "brier": 0.10749,
+        "auroc": 0.778
+      },
+      {
+        "positives": 694,
+        "n": 2964,
+        "brier": 0.14961,
+        "auroc": 0.7385
+      },
+      {
+        "positives": 954,
+        "n": 2964,
+        "brier": 0.18185,
+        "auroc": 0.7307
+      },
+      {
+        "positives": 1195,
+        "n": 2964,
+        "brier": 0.21048,
+        "auroc": 0.6974
+      },
+      {
+        "positives": 2668,
+        "n": 2964,
+        "brier": 0.08649,
+        "auroc": 0.6624
+      },
+      {
+        "positives": 2373,
+        "n": 2964,
+        "brier": 0.15037,
+        "auroc": 0.6625
+      },
+      {
+        "positives": 1873,
+        "n": 2964,
+        "brier": 0.21749,
+        "auroc": 0.6489
+      },
+      {
+        "positives": 1206,
+        "n": 2964,
+        "brier": 0.22164,
+        "auroc": 0.6687
+      },
+      {
+        "positives": 531,
+        "n": 2964,
+        "brier": 0.14438,
+        "auroc": 0.6642
+      }
+    ],
+    "Ensemble": [
+      {
+        "positives": 474,
+        "n": 2964,
+        "brier": 0.10736,
+        "auroc": 0.7778
+      },
+      {
+        "positives": 694,
+        "n": 2964,
+        "brier": 0.14942,
+        "auroc": 0.7383
+      },
+      {
+        "positives": 954,
+        "n": 2964,
+        "brier": 0.18195,
+        "auroc": 0.7302
+      },
+      {
+        "positives": 1195,
+        "n": 2964,
+        "brier": 0.20938,
+        "auroc": 0.6982
+      },
+      {
+        "positives": 2668,
+        "n": 2964,
+        "brier": 0.08624,
+        "auroc": 0.6705
+      },
+      {
+        "positives": 2373,
+        "n": 2964,
+        "brier": 0.14994,
+        "auroc": 0.6662
+      },
+      {
+        "positives": 1873,
+        "n": 2964,
+        "brier": 0.21701,
+        "auroc": 0.6508
+      },
+      {
+        "positives": 1206,
+        "n": 2964,
+        "brier": 0.2201,
+        "auroc": 0.6746
+      },
+      {
+        "positives": 531,
+        "n": 2964,
+        "brier": 0.1432,
+        "auroc": 0.669
+      }
+    ]
+  },
+  "train": 12125,
+  "test": 2964,
+  "patients": 1696,
+  "held": 340,
+  "benchmark": {
+    "Hospital death": {
+      "positives": 98,
+      "n": 788,
+      "brier": 0.09638,
+      "auroc": 0.8072
+    },
+    "Hospital stay >7 days": {
+      "positives": 521,
+      "n": 788,
+      "brier": 0.1979,
+      "auroc": 0.6983
+    }
+  }
+}

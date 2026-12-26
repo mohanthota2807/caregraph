@@ -1,0 +1,12 @@
+data/
+.venv/
+.env*
+__pycache__/
+*.pyc
+*.log
+*.pt
+*.npz
+*.ubj
+*.gz
+*.zip
+*.pdf
